@@ -20,29 +20,29 @@
     "@astrojs/rss": "^4.0.19",
     "@astrojs/sitemap": "^3.7.6",
     "@portabletext/to-html": "^6.0.0",
-    "@sanity/astro": "^4.1.0",
+    "@sanity/astro": "^4.1.1",
     "@sanity/client": "^8.17.0",
     "@sanity/icons": "^5.4.0",
     "@sanity/image-url": "^2.2.0",
-    "@sanity/orderable-document-list": "^2.0.29",
+    "@sanity/orderable-document-list": "^2.0.31",
     "@tailwindcss/typography": "^0.5.20",
     "@tailwindcss/vite": "^4.3.5",
     "astro": "^7.4.13",
-    "eslint": "^10.15.0",
+    "eslint": "^10.16.0",
     "preact": "^11.2.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "sanity": "^6.24.0",
-    "styled-components": "^6.6.0",
+    "sanity": "^6.25.0",
+    "styled-components": "^6.7.0",
     "tailwindcss": "^4.3.5"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "eslint-config-prettier": "^10.1.8",
+    "eslint-config-prettier": "^10.1.9",
     "prettier": "^3.10.1",
     "prettier-plugin-tailwindcss": "^0.8.1",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.73.0"
+    "typescript-eslint": "^8.74.0"
   },
   "overrides": {
     "@vercel/frameworks": {
